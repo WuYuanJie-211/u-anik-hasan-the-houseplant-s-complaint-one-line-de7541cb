@@ -5,3 +5,5 @@
 # The Houseplant's Complaint — One Line
 
 One text message from a thirsty houseplant to its owner, after a week without water. A single line of at most 20 words.
+
+Run `node main.ts` (plain Node, no build step) to validate the line and write it to `/output/entry.txt`.

@@ -21,6 +21,12 @@ function main(): void {
   if (LINE.trim().length === 0) {
     throw new Error("Line must not be empty");
   }
+  if (LINE !== LINE.trim()) {
+    throw new Error("Line must not have leading or trailing whitespace");
+  }
+  if (/\s{2,}/.test(LINE)) {
+    throw new Error("Line must not contain double spaces");
+  }
   if (LINE.includes("\n") || LINE.includes("\r")) {
     throw new Error("Entry must be exactly one line");
   }
